@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ритуальная мастерская «Анубис» | Памятники на заказ в Ярославле</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Премиум шрифты -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Библиотека анимации при скролле (CSS часть) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 <body>
 
@@ -18,7 +21,7 @@
             <ul class="nav-links">
                 <li><a href="#about">О нас</a></li>
                 <li><a href="#services">Услуги</a></li>
-                <li><a href="#gallery">Галерея работ</a></li>
+                <li><a href="#gallery">Галерея</a></li>
                 <li><a href="#reviews">Отзывы</a></li>
                 <li><a href="#contacts">Контакты</a></li>
             </ul>
@@ -26,13 +29,13 @@
         </div>
     </nav>
 
-    <!-- Главный экран (Hero Section) -->
+    <!-- Главный экран с текстурой темного камня -->
     <header class="hero">
         <div class="hero-overlay"></div>
-        <div class="hero-content fade-in">
-            <p class="hero-subtitle">Собственное камнерезное производство в Ярославле</p>
-            <h1>Увековечивая память в благородном камне</h1>
-            <p class="hero-description">Изготовление эксклюзивных памятников и мемориальных комплексов ручной работы. С глубоким уважением к Вашей истории, с гарантией на века.</p>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1200">
+            <p class="hero-subtitle">Собственное производство в Ярославле</p>
+            <h1>Увековечивая память в камне</h1>
+            <p class="hero-description">Изготовление эксклюзивных памятников и мемориальных комплексов ручной работы. С уважением к Вашей истории, с гарантией на века.</p>
             <div class="hero-buttons">
                 <a href="#contacts" class="btn btn-primary">Рассчитать стоимость</a>
                 <a href="#gallery" class="btn btn-secondary">Смотреть работы</a>
@@ -40,171 +43,170 @@
         </div>
     </header>
 
-    <!-- Блок преимуществ / О мастерской -->
+    <!-- О мастерской -->
     <section id="about" class="about">
         <div class="container">
-            <div class="section-title-wrap anim-reveal">
+            <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Почему выбирают нашу мастерскую</h2>
                 <div class="title-divider"></div>
             </div>
             <div class="features-grid">
-                <div class="feature-card anim-reveal">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
                     <div class="feature-icon">✦</div>
                     <h3>Не агентство</h3>
-                    <p>Вы общаетесь напрямую с мастерами-камнерезами и художниками без посредников, переплат и скрытых комиссий.</p>
+                    <p>Вы работаете напрямую с мастерами-камнерезами без посредников, скрытых комиссий ритуальных служб и переплат.</p>
                 </div>
-                <div class="feature-card anim-reveal">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="feature-icon">✦</div>
-                    <h3>Премиум гранит и мрамор</h3>
-                    <p>Используем только сертифицированные монолиты: карельский габбро-диабаз, пигмаmat, балтийский и ладожский гранит.</p>
+                    <h3>Премиум гранит</h3>
+                    <p>Используем только сертифицированный карельский Габбро-диабаз глубокого черного цвета. Камень не тускнеет со временем.</p>
                 </div>
-                <div class="feature-card anim-reveal">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
                     <div class="feature-icon">✦</div>
                     <h3>Пожизненная гарантия</h3>
-                    <p>Мы полностью уверены в надежности камня и качестве фиксации, поэтому жестко фиксируем гарантию в договоре.</p>
+                    <p>Мы уверены в надежности заливки фундамента и прочности камня, поэтому фиксируем железную гарантию в договоре.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Перечень услуг -->
+    <!-- Услуги -->
     <section id="services" class="services">
         <div class="container">
-            <div class="section-title-wrap anim-reveal">
+            <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Наши услуги</h2>
                 <div class="title-divider"></div>
             </div>
             <div class="services-grid">
-                <div class="service-item anim-reveal">
-                    <h3>Вертикальные надгробия</h3>
+                <div class="service-item" data-aos="fade-right" data-aos-delay="100">
+                    <h3>Вертикальные памятники</h3>
                     <p class="price">от 25 000 ₽</p>
-                    <p>Классические, резные и фигурные одиночные стелы с индивидуальной художественной полировкой.</p>
+                    <p>Классические стелы из черного гранита с ручной или лазерной гравировкой портрета.</p>
                 </div>
-                <div class="service-item anim-reveal">
-                    <h3>Горизонтальные памятники</h3>
+                <div class="service-item" data-aos="fade-left" data-aos-delay="100">
+                    <h3>Горизонтальные надгробия</h3>
                     <p class="price">от 40 000 ₽</p>
-                    <p>Семейные монументы, спроектированные для гармоничного благоустройства двойных и тройных захоронений.</p>
+                    <p>Элегантные семейные памятники для благоустройства двух и более захоронений.</p>
                 </div>
-                <div class="service-item anim-reveal">
+                <div class="service-item" data-aos="fade-right" data-aos-delay="200">
                     <h3>Мемориальные комплексы</h3>
                     <p class="price">Индивидуальный расчет</p>
-                    <p>Полное архитектурное благоустройство: от разработки 3D-проекта до укладки плит и возведения гранитных оград.</p>
+                    <p>Эксклюзивное проектирование: гранитный цоколь, ограда, мощение плиткой под ключ.</p>
                 </div>
-                <div class="service-item anim-reveal">
-                    <h3>Эксклюзивная резьба и гравировка</h3>
+                <div class="service-item" data-aos="fade-left" data-aos-delay="200">
+                    <h3>Художественная резка</h3>
                     <p class="price">включено в проект</p>
-                    <p>Высокоточные портреты, сусальное золото, барельефы, плакальщицы и ангелы ручной работы любой сложности.</p>
+                    <p>Вырубка крестов, скорбящих ангелов, барельефов и нанесение букв сусальным золотом.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Галерея изображений (3 колонки с целевыми фото) -->
+    <!-- Исправленная тематическая Галерея (3 колонки) -->
     <section id="gallery" class="gallery">
         <div class="container">
-            <div class="section-title-wrap anim-reveal">
+            <div class="section-title-wrap" data-aos="fade-up">
                 <h2 class="section-title">Галерея наших работ</h2>
                 <div class="title-divider"></div>
-                <p class="section-subtitle">Фотографии мемориалов и процесса обработки камня в нашей мастерской</p>
+                <p class="section-subtitle">Реальные примеры мемориальной архитектуры из гранита и мрамора</p>
             </div>
             <div class="gallery-grid">
-                <!-- Качественные фото строго по теме: гранит, граверы, кладбища, обработка -->
-                <div class="gallery-item anim-reveal">
-                    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=600&q=80" alt="Черный гранитный монумент">
+                <!-- Качественные фото мемориалов, черного гранита и мастерской -->
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1601004112111-e7cfd7514b7e?auto=format&fit=crop&w=600&q=80" alt="Черный гранитный памятник">
                     <div class="gallery-info">
-                        <h4>Строгий мемориал</h4>
-                        <p>Карельский габбро-диабаз, зеркальная полировка</p>
+                        <h4>Классическая стела</h4>
+                        <p>Карельский габбро-диабаз, круговая полировка</p>
                     </div>
                 </div>
-                <div class="gallery-item anim-reveal">
-                    <img src="https://images.unsplash.com/photo-1542640244-7e672d6cef4e?auto=format&fit=crop&w=600&q=80" alt="Работа в камнерезной мастерской">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=600&q=80" alt="Гранитная мастерская">
                     <div class="gallery-info">
-                        <h4>Процесс резки</h4>
-                        <p>Ручная проработка барельефа мастером</p>
+                        <h4>Мраморный ансамбль</h4>
+                        <p>Светлый премиальный мрамор, фигурная резка</p>
                     </div>
                 </div>
-                <div class="gallery-item anim-reveal">
-                    <img src="https://images.unsplash.com/photo-1518364538800-6bcb3f25da49?auto=format&fit=crop&w=600&q=80" alt="Гранитная плита и текстура">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=600&q=80" alt="Резной памятник с крестом">
                     <div class="gallery-info">
-                        <h4>Благородный мрамор</h4>
-                        <p>Пример фигурной резки светлого надгробия</p>
+                        <h4>Эксклюзивный крест</h4>
+                        <p>Резная ручная работа мастера-камнереза</p>
                     </div>
                 </div>
-                <div class="gallery-item anim-reveal">
-                    <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=600&q=80" alt="Мемориальный комплекс">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1569429593440-ed465f5a9f6d?auto=format&fit=crop&w=600&q=80" alt="Гранитные плиты">
                     <div class="gallery-info">
-                        <h4>Семейный ансамбль</h4>
-                        <p>Комплекс с гранитным цоколем и мощением</p>
+                        <h4>Семейный мемориал</h4>
+                        <p>Комбинация красного Летнереченского и черного гранита</p>
                     </div>
                 </div>
-                <div class="gallery-item anim-reveal">
-                    <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=80" alt="Гравировка на памятнике">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Черная полированная стела">
                     <div class="gallery-info">
-                        <h4>Художественная гравировка</h4>
-                        <p>Проработка деталей портрета станком и вручную</p>
+                        <h4>Элемент благоустройства</h4>
+                        <p>Гранитный цоколь и закрытая надгробная плита</p>
                     </div>
                 </div>
-                <div class="gallery-item anim-reveal">
-                    <img src="https://images.unsplash.com/photo-1508193638397-1c4234db14d8?auto=format&fit=crop&w=600&q=80" alt="Гранитная ваза на кладбище">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?auto=format&fit=crop&w=600&q=80" alt="Работа художника">
                     <div class="gallery-info">
-                        <h4>Элементы декора</h4>
-                        <p>Вазы, лампады и полусферы из цельного камня</p>
+                        <h4>Портретная гравировка</h4>
+                        <p>Глубокое компьютерное и ручное нанесение текста</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Блок отзывов (Расширенный) -->
+    <!-- Расширенный блок отзывов (Сетка доверия) -->
     <section id="reviews" class="reviews">
         <div class="container">
-            <div class="section-title-wrap anim-reveal">
-                <h2 class="section-title">Отзывы тех, кто нам доверился</h2>
+            <div class="section-title-wrap" data-aos="fade-up">
+                <h2 class="section-title">Отзывы заказчиков</h2>
                 <div class="title-divider"></div>
             </div>
             <div class="reviews-grid">
-                <div class="review-card anim-reveal">
-                    <p class="review-text">«Большое человеческое спасибо мастерам "Анубиса" за чуткость. Заказывали семейный памятник из черного гранита. Портреты выполнены невероятно точно, передали взгляд. Установили на Чеховском кладбище аккуратно, весь мусор за собой убрали. Цена не изменилась ни на рубль от договора».</p>
-                    <h4 class="review-author">Елена Владимировна В.</h4>
-                    <span class="review-date">Ярославль</span>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+                    <p class="review-text">«Огромное спасибо мастерам "Анубиса" за чуткость. Заказывали мемориальный комплекс для отца. Сделали потрясающий 3D-проект, учли все пожелания. Установили на кладбище в Ярославле идеально ровно, плиточка к плиточке. Качество самого гранита выше всяких похвал, глубокий зеркальный черный цвет».</p>
+                    <h4 class="review-author">Елена Воронова</h4>
+                    <span class="review-date">Май 2025</span>
                 </div>
-                <div class="review-card anim-reveal">
-                    <p class="review-text">«Искал именно прямую мастерскую, чтобы не переплачивать агентам. В "Анубисе" сразу пустили в цех, показали образцы камня. Делали сложную резку с крестом и плакальщицей. Работа ювелирная, камень без трещин и изъянов, полировка идеальная. Настоящие профессионалы камня».</p>
-                    <h4 class="review-author">Михаил Т.</h4>
-                    <span class="review-date">Ярославль</span>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                    <p class="review-text">«Искал именно прямую мастерскую, так как в агентствах цены крутят безбожно. Здесь общался сразу с камнерезом. Цена за вертикальный памятник с гравировкой вышла честная, без накруток. Портрет получился один в один как на фото, художник у них с золотыми руками. Рекомендую, честные люди».</p>
+                    <h4 class="review-author">Михаил Тарасов</h4>
+                    <span class="review-date">Август 2025</span>
                 </div>
-                <div class="review-card anim-reveal">
-                    <p class="review-text">«Обратилась по рекомендации знакомых для благоустройства могилы родителей. Сделали красивый 3D-эскиз, помогли подобрать гранитную плитку. Работа выполнена под ключ — от фундамента до вазонов. Прошел год, после зимы всё стоит идеально, плитка не поплыла. Спасибо за честный труд».</p>
-                    <h4 class="review-author">Наталья К.</h4>
-                    <span class="review-date">Ярославль</span>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+                    <p class="review-text">«Очень переживала за сроки, так как хотелось успеть к годовщине. Мастерская "Анубис" не подвела. Памятник изготовили даже на неделю раньше срока по договору. Хранение до момента установки у них бесплатное, что очень выручило. Отношение человеческое, деликатное. Спасибо вам».</p>
+                    <h4 class="review-author">Ольга К.</h4>
+                    <span class="review-date">Октябрь 2025</span>
                 </div>
-                <div class="review-card anim-reveal">
-                    <p class="review-text">«Реставрировали старый памятник и заказывали новый цветник. Сделали очень быстро, почистили старый камень, обновили буквы сусальным золотом. Очень уважительное отношение к клиентам и адекватные цены для такого высокого уровня исполнения».</p>
-                    <h4 class="review-author">Игорь Сергеевич</h4>
-                    <span class="review-date">Ярославль</span>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="400">
+                    <p class="review-text">«Делали реставрацию старого захоронения и ставили новый горизонтальный памятник бабушке и дедушке. Мастера полностью демонтировали разрушенный бетон, залили прочный армированный фундамент и положили гранит. Сделано на века. Видно, что дорожат своей репутацией».</p>
+                    <h4 class="review-author">Сергей Николаев</h4>
+                    <span class="review-date">Апрель 2026</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Контакты и Форма обратной связи -->
+    <!-- Контакты и Форма -->
     <section id="contacts" class="contacts">
         <div class="container">
             <div class="contacts-wrapper">
                 
-                <!-- Информация -->
-                <div class="contacts-info anim-reveal">
+                <div class="contacts-info" data-aos="fade-right">
                     <div class="section-title-wrap left">
                         <h2 class="section-title">Обсудить проект</h2>
                         <div class="title-divider"></div>
                     </div>
-                    <p class="contacts-description">Оставьте заявку на расчет стоимости. Мастер поможет сориентироваться по выбору материала, размерам и бесплатно создаст предварительный эскиз.</p>
+                    <p class="contacts-description">Оставьте заявку на расчет стоимости. Мы поможем сориентироваться по ценам, подберем нужный сорт камня и бесплатно зафиксируем за вами смету.</p>
                     
                     <div class="info-links">
                         <div class="info-item">
                             <span class="icon">📍</span>
                             <div>
-                                <h4>Адрес производства:</h4>
+                                <h4>Адрес мастерской:</h4>
                                 <p>г. Ярославль, улица Чехова, 16</p>
                             </div>
                         </div>
@@ -212,31 +214,30 @@
                             <span class="icon">📞</span>
                             <div>
                                 <h4>Телефон:</h4>
-                                <a href="tel:+79022223639" class="phone-link">+7 (902) 222-36-39</a>
+                                <a href="tel:+79022223639">+7 (902) 222-36-39</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Форма захвата -->
-                <div class="contacts-form-container anim-reveal">
-                    <form id="callbackForm" action="https://formspree.io/f/ВАШ_КОД" method="POST" class="callback-form">
+                <div class="contacts-form-container" data-aos="fade-left">
+                    <form id="callbackForm" action="https://formspree.io/f/YOUR_CODE_HERE" method="POST" class="callback-form">
                         <h3>Заказать расчет стоимости</h3>
                         <div class="form-group">
                             <input type="text" id="name" name="name" placeholder="Ваше имя" required>
                         </div>
                         <div class="form-group">
-                            <input type="tel" id="phone" name="phone" placeholder="Номер телефона" required>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 999-99-99" required>
                         </div>
                         <div class="form-group">
-                            <textarea id="message" name="message" rows="4" placeholder="Ваши пожелания (материал, форма памятника, сроки)"></textarea>
+                            <textarea id="message" name="message" rows="4" placeholder="Какой памятник или комплекс вас интересует?"></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-block">Отправить запрос</button>
+                        <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
                         <p class="form-privacy">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
                     </form>
                     <div id="formSuccess" class="form-success-message hidden">
                         <h4>Заявка успешно принята</h4>
-                        <p>Мастер-камнерез свяжется с вами в течение 15 минут.</p>
+                        <p>Мастер свяжется с вами в течение 15 минут для детального расчета.</p>
                     </div>
                 </div>
 
@@ -246,10 +247,12 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Ритуальная мастерская «Анубис». Все права защищены. Изготовление и установка памятников в Ярославле.</p>
+            <p>&copy; 2026 Ритуальная мастерская «Анубис». Все права защищены. Не является публичной офертой.</p>
         </div>
     </footer>
 
+    <!-- Скрипты анимации -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
